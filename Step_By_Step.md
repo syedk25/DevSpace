@@ -15,5 +15,11 @@ npm install lucide-react
 install React Router ;
 
 ```Shell
-npm install react-router-dom 
+npm install react-router-dom
+```
+
+install Markdown ;
+
+```Shell
+npm install react-markdown
 ```

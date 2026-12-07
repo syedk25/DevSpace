@@ -1,5 +1,191 @@
 @import "tailwindcss";
 
 @theme {
-  --color-gfg-green: #308d46;
+  --color-gfg-green: #2f8d46;
+  --color-gfg-green-dark: #237a3b;
+  --color-gfg-green-light: #e8f5eb;
+  --color-gfg-green-subtle: #f3faf4;
+  --color-gfg-on-green: #ffffff;
+  --color-gfg-background: #f8faf8;
+  --color-gfg-surface: #ffffff;
+  --color-gfg-text: #1f2937;
+  --color-gfg-muted: #64748b;
+  --color-gfg-border: #e2e8e4;
+}
+
+.tiptap table {
+  width: 100%;
+  margin: 1rem 0;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.tiptap th,
+.tiptap td {
+  min-width: 6rem;
+  padding: 0.5rem;
+  border: 1px solid var(--color-gfg-border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.tiptap th {
+  background: var(--color-gfg-green-light);
+  font-weight: 600;
+}
+
+.tiptap th > p,
+.tiptap td > p {
+  margin: 0;
+}
+
+.tiptap ul[data-type="taskList"] {
+  padding-left: 0;
+  list-style: none;
+}
+
+.tiptap ul[data-type="taskList"] > li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-left: 0;
+}
+
+.tiptap ul[data-type="taskList"] input[type="checkbox"] {
+  margin-top: 0.25rem;
+  accent-color: var(--color-gfg-green);
+}
+
+.code-theme-github .tiptap pre {
+  background: #f6f8fa;
+  color: #24292f;
+}
+
+.code-theme-github .tiptap .code-block-header {
+  background: #eaeef2;
+  color: #24292f;
+}
+
+.code-theme-dracula .tiptap pre {
+  background: #282a36;
+  color: #f8f8f2;
+}
+
+.code-theme-dracula .tiptap .code-block-header {
+  background: #343746;
+  color: #f8f8f2;
+}
+
+.code-theme-monokai .tiptap pre {
+  background: #272822;
+  color: #f8f8f2;
+}
+
+.code-theme-monokai .tiptap .code-block-header {
+  background: #3e3d32;
+  color: #f8f8f2;
+}
+
+.tiptap .code-block-content {
+  margin: 0;
+  border-radius: 0;
+}
+
+.code-theme-github .tiptap pre code,
+.code-theme-dracula .tiptap pre code,
+.code-theme-monokai .tiptap pre code {
+  padding: 0;
+  background: transparent;
+  color: inherit;
+}
+
+.code-theme-github .hljs-comment,
+.code-theme-github .hljs-quote {
+  color: #6a737d;
+  font-style: italic;
+}
+
+.code-theme-github .hljs-keyword,
+.code-theme-github .hljs-meta {
+  color: #d73a49;
+}
+
+.code-theme-github .hljs-string,
+.code-theme-github .hljs-regexp {
+  color: #032f62;
+}
+
+.code-theme-github .hljs-number,
+.code-theme-github .hljs-literal {
+  color: #005cc5;
+}
+
+.code-theme-github .hljs-title,
+.code-theme-github .hljs-function {
+  color: #6f42c1;
+}
+
+.code-theme-github .hljs-built_in,
+.code-theme-github .hljs-type {
+  color: #e36209;
+}
+
+.code-theme-dracula .hljs-comment,
+.code-theme-dracula .hljs-quote {
+  color: #6272a4;
+}
+
+.code-theme-dracula .hljs-keyword,
+.code-theme-dracula .hljs-meta {
+  color: #ff79c6;
+}
+
+.code-theme-dracula .hljs-string,
+.code-theme-dracula .hljs-regexp {
+  color: #f1fa8c;
+}
+
+.code-theme-dracula .hljs-number,
+.code-theme-dracula .hljs-literal {
+  color: #bd93f9;
+}
+
+.code-theme-dracula .hljs-title,
+.code-theme-dracula .hljs-function {
+  color: #50fa7b;
+}
+
+.code-theme-dracula .hljs-built_in,
+.code-theme-dracula .hljs-type {
+  color: #8be9fd;
+}
+
+.code-theme-monokai .hljs-comment,
+.code-theme-monokai .hljs-quote {
+  color: #75715e;
+}
+
+.code-theme-monokai .hljs-keyword,
+.code-theme-monokai .hljs-meta {
+  color: #f92672;
+}
+
+.code-theme-monokai .hljs-string,
+.code-theme-monokai .hljs-regexp {
+  color: #e6db74;
+}
+
+.code-theme-monokai .hljs-number,
+.code-theme-monokai .hljs-literal {
+  color: #ae81ff;
+}
+
+.code-theme-monokai .hljs-title,
+.code-theme-monokai .hljs-function {
+  color: #a6e22e;
+}
+
+.code-theme-monokai .hljs-built_in,
+.code-theme-monokai .hljs-type {
+  color: #66d9ef;
 }
